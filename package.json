@@ -1,6 +1,6 @@
 {
     "name": "@fiduswriter/books",
-    "version": "0.2.3",
+    "version": "0.2.4",
     "description": "Fidus Writer book importers and exporters",
     "keywords": [
         "fiduswriter",
