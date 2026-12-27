@@ -4,14 +4,10 @@
 #
 msgid ""
 msgstr ""
-"Language: zh_Hans\n"
 "Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh_Hans\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-
-msgid ""
-"A personal passphrase is required to work with books that contain encrypted "
-"chapters. Please set up or unlock your personal passphrase in your profile "
-"settings."
+msgid "A personal passphrase is required to work with books that contain encrypted chapters. Please set up or unlock your personal passphrase in your profile settings."
 msgstr "需要个人密码才能使用包含加密章节的书籍。请在您的个人资料设置中设置或解锁您的个人密码。"
 
 msgid "A4"
@@ -278,9 +274,7 @@ msgstr "HTML 图书导出完成。"
 msgid "HTML book export has been initiated."
 msgstr "HTML 图书导出已启动。"
 
-msgid ""
-"If this chapter starts a part of the book, specify the title of that part "
-"here"
+msgid "If this chapter starts a part of the book, specify the title of that part here"
 msgstr "如果此章节开始书籍的一个分部，请在此处指定该分部的标题"
 
 msgid "Internal links without target"
@@ -337,9 +331,7 @@ msgstr "ODT相关设置"
 msgid "ODT Template"
 msgstr "ODT模板"
 
-msgid ""
-"One or more encrypted chapters could not be decrypted. See the error "
-"notifications for details."
+msgid "One or more encrypted chapters could not be decrypted. See the error notifications for details."
 msgstr "无法解密一个或多个加密章节。有关详细信息，请参阅错误通知。"
 
 msgid "Open document"
@@ -480,15 +472,10 @@ msgstr "没有未解决的评论。"
 msgid "There are no unresolved tracked changes."
 msgstr "没有未解决的跟踪更改。"
 
-msgid ""
-"This book contains encrypted chapters. A personal passphrase is required to "
-"export or run a sanity check on this book."
+msgid "This book contains encrypted chapters. A personal passphrase is required to export or run a sanity check on this book."
 msgstr "本书包含加密章节。导出本书或对其进行健全性检查需要个人密码。"
 
-msgid ""
-"This book contains encrypted chapters. A personal passphrase is required to "
-"perform a sanity check. Please set up or unlock your personal passphrase in "
-"your profile settings."
+msgid "This book contains encrypted chapters. A personal passphrase is required to perform a sanity check. Please set up or unlock your personal passphrase in your profile settings."
 msgstr "本书包含加密章节。需要个人密码来执行健全性检查。请在您的个人资料设置中设置或解锁您的个人密码。"
 
 msgid "Title"
@@ -505,3 +492,4 @@ msgstr "无题"
 
 msgid "Version"
 msgstr "版本"
+

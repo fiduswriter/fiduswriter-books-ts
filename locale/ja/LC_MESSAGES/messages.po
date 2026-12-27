@@ -4,16 +4,11 @@
 #
 msgid ""
 msgstr ""
-"Language: ja\n"
 "Content-Type: text/plain; charset=UTF-8\n"
+"Language: ja\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-
-msgid ""
-"A personal passphrase is required to work with books that contain encrypted "
-"chapters. Please set up or unlock your personal passphrase in your profile "
-"settings."
-msgstr ""
-"暗号化された章を含む書籍を操作するには、個人用パスフレーズが必要です。プロファイル設定で個人パスフレーズを設定またはロック解除してください。"
+msgid "A personal passphrase is required to work with books that contain encrypted chapters. Please set up or unlock your personal passphrase in your profile settings."
+msgstr "暗号化された章を含む書籍を操作するには、個人用パスフレーズが必要です。プロファイル設定で個人パスフレーズを設定またはロック解除してください。"
 
 msgid "A4"
 msgstr "A4"
@@ -279,9 +274,7 @@ msgstr "HTML ブックのエクスポートが完了しました。"
 msgid "HTML book export has been initiated."
 msgstr "HTML ブックのエクスポートが開始されました。"
 
-msgid ""
-"If this chapter starts a part of the book, specify the title of that part "
-"here"
+msgid "If this chapter starts a part of the book, specify the title of that part here"
 msgstr "この章が本の一部の始まりの場合は、その部のタイトルをここに指定してください"
 
 msgid "Internal links without target"
@@ -338,9 +331,7 @@ msgstr "ODT関連の設定"
 msgid "ODT Template"
 msgstr "ODT テンプレート"
 
-msgid ""
-"One or more encrypted chapters could not be decrypted. See the error "
-"notifications for details."
+msgid "One or more encrypted chapters could not be decrypted. See the error notifications for details."
 msgstr "1 つ以上の暗号化されたチャプターを復号化できませんでした。詳細については、エラー通知を参照してください。"
 
 msgid "Open document"
@@ -481,17 +472,11 @@ msgstr "未解決のコメントはありません。"
 msgid "There are no unresolved tracked changes."
 msgstr "未解決の変更履歴はありません。"
 
-msgid ""
-"This book contains encrypted chapters. A personal passphrase is required to "
-"export or run a sanity check on this book."
+msgid "This book contains encrypted chapters. A personal passphrase is required to export or run a sanity check on this book."
 msgstr "この本には暗号化された章が含まれています。この本をエクスポートまたは整合性チェックを実行するには、個人用パスフレーズが必要です。"
 
-msgid ""
-"This book contains encrypted chapters. A personal passphrase is required to "
-"perform a sanity check. Please set up or unlock your personal passphrase in "
-"your profile settings."
-msgstr ""
-"この本には暗号化された章が含まれています。健全性チェックを実行するには、個人のパスフレーズが必要です。プロファイル設定で個人パスフレーズを設定またはロック解除してください。"
+msgid "This book contains encrypted chapters. A personal passphrase is required to perform a sanity check. Please set up or unlock your personal passphrase in your profile settings."
+msgstr "この本には暗号化された章が含まれています。健全性チェックを実行するには、個人のパスフレーズが必要です。プロファイル設定で個人パスフレーズを設定またはロック解除してください。"
 
 msgid "Title"
 msgstr "タイトル"
@@ -507,3 +492,4 @@ msgstr "無題"
 
 msgid "Version"
 msgstr "バージョン"
+
